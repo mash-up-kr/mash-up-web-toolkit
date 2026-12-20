@@ -30,6 +30,7 @@ Mash-Up 웹팀의 반복적인 개발 작업을 자동화하고 개선하는 도
 | [`@mash-up-web-toolkit/generate-api`](./packages/cli/generate-api)       | [![npm](https://img.shields.io/npm/v/@mash-up-web-toolkit/generate-api)](https://www.npmjs.com/package/@mash-up-web-toolkit/generate-api)       | OpenAPI 스펙 기반 API 클라이언트 자동 생성    |
 | [`@mash-up-web-toolkit/generate-config`](./packages/cli/generate-config) | [![npm](https://img.shields.io/npm/v/@mash-up-web-toolkit/generate-config)](https://www.npmjs.com/package/@mash-up-web-toolkit/generate-config) | 프로젝트 설정 템플릿 생성                     |
 | [`@mash-up-web-toolkit/auto-routing`](./packages/cli/auto-routing)       | [![npm](https://img.shields.io/npm/v/@mash-up-web-toolkit/auto-routing)](https://www.npmjs.com/package/@mash-up-web-toolkit/auto-routing)       | Next.js App Router 기반 라우트 상수 자동 생성 |
+| [ReMynd](https://remyndai.com) | - | Mac과 AI 에이전트를 위한 로컬 포토그래픽 메모리. |
 
 ### 공통 라이브러리
 
